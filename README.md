@@ -8,7 +8,7 @@
 
 OpenMaas 是面向私有化部署的模型训推与推理平台，覆盖基座模型、数据集、训练、模型制品、推理服务、评测、模型压缩、镜像与资源治理，并通过统一的训推流水线把这些能力组织成可交付的运行。
 
-> **项目状态**：OpenMaas 目前处于开源收尾阶段，代码仓库与文档站即将开放。
+> **当前版本**：`v0.2.0` · 代码仓库：[Gitee](https://gitee.com/openmaas-org/openmaas) / [GitHub](https://github.com/openmaas-org/openmaas)
 > **许可证**：[Apache-2.0](./LICENSE)
 > **作者**：OpenMaas Team · XU Meng（许猛）
 
@@ -52,16 +52,15 @@ flowchart TB
 
 ## 快速开始
 
-代码仓库公开后，可使用 Docker Compose 启动单机环境：
+使用源码构建启动单机环境（Linux + CPU）：
 
 ```bash
-git clone <OpenMaas repository URL> ai-maas
-cd ai-maas/deploy/docker-compose
-cp .env.example .env
-docker compose up -d --build
+git clone https://gitee.com/openmaas-org/openmaas.git
+cd openmaas
+bash deploy/scripts/quickstart.sh
 ```
 
-开发环境入口：
+入口：
 
 ```text
 Web:     http://localhost:5173
@@ -86,7 +85,7 @@ Gateway: http://localhost:18080
 
 ## 参与贡献
 
-欢迎 Issue、文档改进和代码贡献。代码仓库公开前，请先通过 Issue 或 Discussion 沟通；公开后按 [CONTRIBUTING.md](./CONTRIBUTING.md) 提交。
+欢迎 Issue、文档改进和代码贡献。提交前请阅读 [CONTRIBUTING.md](./CONTRIBUTING.md)，安全问题请按 [SECURITY.md](./SECURITY.md) 报告。
 
 ## 许可
 

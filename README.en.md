@@ -8,7 +8,7 @@
 
 OpenMaas is a self-hosted platform for model training, inference, and evaluation. It covers base models, datasets, training, model artifacts, inference services, evaluation, model compression, image management, and resource governance, and connects these capabilities through a unified training-to-inference pipeline.
 
-> **Status:** OpenMaas is in open-source closeout. The public repository and documentation site are coming soon.
+> **Current release:** `v0.2.0` · Code repository: [Gitee](https://gitee.com/openmaas-org/openmaas) / [GitHub](https://github.com/openmaas-org/openmaas)
 > **License:** [Apache-2.0](./LICENSE)
 > **Authors:** OpenMaas Team · XU Meng (许猛)
 
@@ -52,16 +52,15 @@ See [Architecture](./docs/architecture.en.md) for details.
 
 ## Quick Start
 
-After the code repository is public, start a single-node Docker Compose environment:
+Start a single-node source-build environment (Linux + CPU):
 
 ```bash
-git clone <OpenMaas repository URL> ai-maas
-cd ai-maas/deploy/docker-compose
-cp .env.example .env
-docker compose up -d --build
+git clone https://gitee.com/openmaas-org/openmaas.git
+cd openmaas
+bash deploy/scripts/quickstart.sh
 ```
 
-Development endpoints:
+Endpoints:
 
 ```text
 Web:     http://localhost:5173
@@ -86,7 +85,7 @@ See [Quickstart](./docs/quickstart.en.md) and [Deployment](./docs/deployment.en.
 
 ## Contributing
 
-Issues, documentation improvements, and code contributions are welcome. Before the code repository is public, please use Issues or Discussions to start a conversation. After launch, follow [CONTRIBUTING.en.md](./CONTRIBUTING.en.md).
+Issues, documentation improvements, and code contributions are welcome. Read [CONTRIBUTING.en.md](./CONTRIBUTING.en.md) before submitting; report security issues as described in [SECURITY.en.md](./SECURITY.en.md).
 
 ## License
 

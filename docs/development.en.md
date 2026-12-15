@@ -2,7 +2,7 @@
 
 [English](./development.en.md) | [简体中文](./development.md)
 
-> OpenMaas has a code repository and this documentation repository. The code repository is coming soon; this repository holds product docs, architecture, protocol references, and development logs.
+> OpenMaas has a code repository ([Gitee](https://gitee.com/openmaas-org/openmaas) / [GitHub](https://github.com/openmaas-org/openmaas)) and this documentation repository. This repository holds product docs, architecture, protocol references, and development logs.
 
 ## Stack
 
@@ -23,11 +23,11 @@
 
 ## Code Repository
 
-After the repository is public:
+Clone and work with the code repository:
 
 ```bash
-git clone <OpenMaas repository URL> ai-maas
-cd ai-maas
+git clone https://gitee.com/openmaas-org/openmaas.git
+cd openmaas
 ```
 
 Java:

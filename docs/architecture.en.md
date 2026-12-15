@@ -2,7 +2,7 @@
 
 [English](./architecture.en.md) | [简体中文](./architecture.md)
 
-> OpenMaas is in open-source closeout. This document describes the current architecture; APIs and deployment details may continue to change.
+> This document describes the OpenMaas v0.2.0 architecture; APIs and deployment details may continue to evolve.
 
 ## Overview
 
@@ -36,9 +36,9 @@ ArchUnit guards the dependency direction.
 
 | Service | Responsibility |
 |---|---|
-| `base-model-service` | Base-model registration, pull, scan, and variants |
+| `model-service` | Base-model registration, pull, scan, and variants |
 | `dataset-service` | Dataset import, scan, versions, subsets, and lineage |
-| `training-orchestration` | Training jobs and the runtime control plane |
+| `training-service` | Training jobs and the runtime control plane |
 | `pipeline-service` | Pipeline runs, stages, preflight, leases, recovery, and cost |
 | `artifact-service` | Artifact registration, promotion, Model Card, and release governance |
 | `serving-service` | Inference instances, endpoints, routes, and API keys |

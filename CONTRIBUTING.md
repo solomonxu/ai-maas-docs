@@ -2,13 +2,13 @@
 
 [简体中文](./CONTRIBUTING.md) | [English](./CONTRIBUTING.en.md)
 
-感谢参与 OpenMaas。项目处于开源收尾阶段，欢迎 Issue、文档改进和代码贡献。
+感谢参与 OpenMaas。代码仓库：[Gitee](https://gitee.com/openmaas-org/openmaas) / [GitHub](https://github.com/openmaas-org/openmaas)；欢迎 Issue、文档改进和代码贡献。
 
 ## 沟通
 
 - 问题与建议：提交 Issue（Bug / Feature / Docs）；
 - 安全漏洞：见 [SECURITY.md](./SECURITY.md)，请勿公开披露；
-- 代码仓库公开前，先通过 Issue 或 Discussion 沟通方案。
+- 先在 Issue 或 Discussion 中沟通方案，再提交 Pull Request。
 
 ## 分支与提交
 
@@ -19,7 +19,7 @@
 
 ## 代码贡献
 
-代码仓库公开后：
+代码贡献：
 
 - Java：遵循 `adapter → app → domain ← infrastructure`，domain 零框架依赖；
 - Python：运行时组件复用公共 SDK，保持协议一致；

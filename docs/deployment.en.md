@@ -16,13 +16,12 @@
 
 ## Single-Node Compose
 
-After the code repository is public:
+Source-build startup (recommended):
 
 ```bash
-git clone <OpenMaas repository URL> ai-maas
-cd ai-maas/deploy/docker-compose
-cp .env.example .env
-docker compose up -d --build
+git clone https://gitee.com/openmaas-org/openmaas.git
+cd openmaas
+bash deploy/scripts/quickstart.sh
 ```
 
 Endpoints:

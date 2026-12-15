@@ -8,7 +8,7 @@
 >
 > Canonical URL: [OpenMaas Documentation URL]
 >
-> OpenMaas is in open-source closeout. Documentation is available at [GitHub](https://github.com/solomonxu/ai-maas-docs) (global) / [Gitee](https://gitee.com/solomonxu/ai-maas-docs) (China mirror); the code repository is coming soon.
+> OpenMaas is in open-source closeout. Documentation is available at [GitHub](https://github.com/solomonxu/ai-maas-docs) (global) / [Gitee](https://gitee.com/solomonxu/ai-maas-docs) (China mirror); the code repository is available at [GitHub](https://github.com/openmaas-org/openmaas) / [Gitee](https://gitee.com/openmaas-org/openmaas).
 
 ## Abstract
 

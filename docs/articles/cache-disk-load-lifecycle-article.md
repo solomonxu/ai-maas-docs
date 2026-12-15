@@ -10,7 +10,7 @@
 
 > **OpenMaas 项目状态**
 >
-> OpenMaas 是面向私有化部署的模型训推与推理平台，当前处于开源收尾阶段。项目文档已开放：[Gitee](https://gitee.com/solomonxu/ai-maas-docs)（国内）/ [GitHub](https://github.com/solomonxu/ai-maas-docs)（全球）；代码仓库即将开放。本文范围限定在推理节点上的模型缓存、磁盘和加载链路，训练集群的完整存储方案另行讨论。
+> OpenMaas 是面向私有化部署的模型训推与推理平台，项目文档已开放：[Gitee](https://gitee.com/solomonxu/ai-maas-docs)（国内）/ [GitHub](https://github.com/solomonxu/ai-maas-docs)（全球）；代码仓库：[Gitee](https://gitee.com/openmaas-org/openmaas) / [GitHub](https://github.com/openmaas-org/openmaas)。本文范围限定在推理节点上的模型缓存、磁盘和加载链路，训练集群的完整存储方案另行讨论。
 
 ## 摘要
 
@@ -525,4 +525,4 @@ MinIO 侧的模型保留、归档和删除策略待确定。节点缓存按 TTL 
 - 文档：[Gitee](https://gitee.com/solomonxu/ai-maas-docs) / [GitHub](https://github.com/solomonxu/ai-maas-docs)
 - 开发日志：[Gitee](https://gitee.com/solomonxu/ai-maas-docs/tree/main/docs/dev-log) / [GitHub](https://github.com/solomonxu/ai-maas-docs/tree/main/docs/dev-log)
 
-OpenMaas 当前处于开源收尾阶段，文档已开放，代码仓库即将开放。文中的测试数据为本地验证记录，不构成生产 SLA。
+OpenMaas 文档已开放，代码仓库：[Gitee](https://gitee.com/openmaas-org/openmaas) / [GitHub](https://github.com/openmaas-org/openmaas)。文中的测试数据为本地验证记录，不构成生产 SLA。

@@ -2,13 +2,13 @@
 
 [English](./CONTRIBUTING.en.md) | [简体中文](./CONTRIBUTING.md)
 
-Thank you for contributing to OpenMaas. The project is in open-source closeout; Issues, documentation improvements, and code contributions are welcome.
+Thank you for contributing to OpenMaas. Code repository: [Gitee](https://gitee.com/openmaas-org/openmaas) / [GitHub](https://github.com/openmaas-org/openmaas); Issues, documentation improvements, and code contributions are welcome.
 
 ## Communication
 
 - Questions and proposals: open an Issue (Bug / Feature / Docs).
 - Security vulnerabilities: see [SECURITY.en.md](./SECURITY.en.md); do not disclose them publicly.
-- Before the code repository is public, use an Issue or Discussion to align on the approach.
+- Align on the approach in an Issue or Discussion before opening a Pull Request.
 
 ## Branches and Commits
 
@@ -19,7 +19,7 @@ Thank you for contributing to OpenMaas. The project is in open-source closeout; 
 
 ## Code Contributions
 
-After the code repository is public, follow the service boundaries, reuse the common runtime SDK, prefer in-house frontend components, and run the relevant unit, architecture, typecheck, build, and i18n checks.
+Follow the service boundaries, reuse the common runtime SDK, prefer in-house frontend components, and run the relevant unit, architecture, typecheck, build, and i18n checks.
 
 ## Documentation Contributions
 

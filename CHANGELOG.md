@@ -4,7 +4,18 @@ OpenMaas follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and se
 
 ## [Unreleased]
 
-Open-source closeout. The public repository and documentation site are coming soon.
+## [0.2.0] - 2026-12-15
+
+OpenMaas v0.2.0 public release documentation sync.
+
+### Added
+
+- Public source repository links and source-build Quickstart commands.
+- Supported scope and known limitations for v0.2.0.
+
+### Changed
+
+- Documentation aligned with the public repository (`openmaas-org/openmaas`), CPU Quickstart, ModelScope default support, and component naming.
 
 ### Added
 

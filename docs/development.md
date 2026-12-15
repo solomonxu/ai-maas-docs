@@ -2,7 +2,7 @@
 
 [简体中文](./development.md) | [English](./development.en.md)
 
-> OpenMaas 由代码仓和文档仓组成。代码仓即将公开；本文档仓负责产品文档、架构、协议和开发日志。
+> OpenMaas 由代码仓（[Gitee](https://gitee.com/openmaas-org/openmaas) / [GitHub](https://github.com/openmaas-org/openmaas)）和文档仓组成；本文档仓负责产品文档、架构、协议和开发日志。
 
 ## 技术栈
 
@@ -23,11 +23,11 @@
 
 ## 代码仓库
 
-代码仓库公开后，按以下方式开发：
+按以下方式获取代码并开发：
 
 ```bash
-git clone <OpenMaas repository URL> ai-maas
-cd ai-maas
+git clone https://gitee.com/openmaas-org/openmaas.git
+cd openmaas
 ```
 
 Java：

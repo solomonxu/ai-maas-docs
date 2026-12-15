@@ -2,7 +2,7 @@
 
 [简体中文](./architecture.md) | [English](./architecture.en.md)
 
-> OpenMaas 处于开源收尾阶段。本文描述当前主干架构，接口与部署细节可能继续调整。
+> 本文描述 OpenMaas v0.2.0 主干架构；接口与部署细节可能继续演进。
 
 ## 总览
 
@@ -10,9 +10,9 @@
 flowchart TB
   UI[Vue 3 Web] --> GW[Spring Cloud Gateway]
   GW --> ADMIN[admin-service]
-  GW --> BM[base-model-service]
+  GW --> BM[model-service]
   GW --> DS[dataset-service]
-  GW --> TR[training-orchestration]
+  GW --> TR[training-service]
   GW --> PS[pipeline-service]
   GW --> AR[artifact-service]
   GW --> SV[serving-service]
@@ -49,9 +49,9 @@ adapter → app → domain ← infrastructure
 
 | 服务 | 职责 |
 |---|---|
-| `base-model-service` | 基座模型登记、拉取、扫描与变体资产 |
+| `model-service` | 基座模型登记、拉取、扫描与变体资产 |
 | `dataset-service` | 数据集登记、导入、扫描、版本、子集与血缘 |
-| `training-orchestration` | 训练任务编排、运行时控制面（runtime-hub） |
+| `training-service` | 训练任务编排、运行时控制面（runtime-hub） |
 | `pipeline-service` | 训推流水线运行、阶段、预检、租约、恢复与成本 |
 | `artifact-service` | 模型制品注册、晋级、Model Card 与发布治理 |
 | `serving-service` | 推理实例、端点、路由与 API Key |

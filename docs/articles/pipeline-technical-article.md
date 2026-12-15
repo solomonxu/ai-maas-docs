@@ -10,7 +10,7 @@
 
 > **OpenMaas 项目状态**
 >
-> OpenMaas 是面向私有化部署的模型训推与推理平台，当前处于开源收尾阶段。项目文档已开放：[Gitee](https://gitee.com/solomonxu/ai-maas-docs)（国内）/ [GitHub](https://github.com/solomonxu/ai-maas-docs)（全球）；代码仓库即将开放。本文聚焦其中的 `pipeline-service` 训推流水线模块，不覆盖平台全部能力。
+> OpenMaas 是面向私有化部署的模型训推与推理平台，项目文档已开放：[Gitee](https://gitee.com/solomonxu/ai-maas-docs)（国内）/ [GitHub](https://github.com/solomonxu/ai-maas-docs)（全球）；代码仓库：[Gitee](https://gitee.com/openmaas-org/openmaas) / [GitHub](https://github.com/openmaas-org/openmaas)。本文聚焦其中的 `pipeline-service` 训推流水线模块，不覆盖平台全部能力。
 
 ## 摘要
 
@@ -545,4 +545,4 @@ sourceId = ...
 - 快速开始：[Gitee](https://gitee.com/solomonxu/ai-maas-docs/blob/main/docs/quickstart.md) / [GitHub](https://github.com/solomonxu/ai-maas-docs/blob/main/docs/quickstart.md)
 - 开发日志：[Gitee](https://gitee.com/solomonxu/ai-maas-docs/tree/main/docs/dev-log) / [GitHub](https://github.com/solomonxu/ai-maas-docs/tree/main/docs/dev-log)
 
-OpenMaas 当前处于开源收尾阶段，文档已开放，代码仓库即将开放。本文中的测试数据为本地回归基线，不构成生产 SLA。
+OpenMaas 文档已开放，代码仓库：[Gitee](https://gitee.com/openmaas-org/openmaas) / [GitHub](https://github.com/openmaas-org/openmaas)。本文中的测试数据为本地回归基线，不构成生产 SLA。

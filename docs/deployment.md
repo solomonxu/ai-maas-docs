@@ -2,7 +2,7 @@
 
 [简体中文](./deployment.md) | [English](./deployment.en.md)
 
-> OpenMaas 当前以 Docker Compose 为主，Helm/K8s 和离线包已具备基础；具体版本以代码仓库的 `deploy/` 为准。
+> OpenMaas v0.2.0 以单机 Docker Compose 为主，Helm/K8s 和离线包已具备基础；具体版本以代码仓库的 `deploy/` 为准。
 
 ## 部署形态
 
@@ -16,13 +16,12 @@
 
 ## 单机 Compose
 
-代码仓库公开后：
+源码构建启动（推荐）：
 
 ```bash
-git clone <OpenMaas repository URL> ai-maas
-cd ai-maas/deploy/docker-compose
-cp .env.example .env
-docker compose up -d --build
+git clone https://gitee.com/openmaas-org/openmaas.git
+cd openmaas
+bash deploy/scripts/quickstart.sh
 ```
 
 入口：
