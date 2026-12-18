@@ -6,6 +6,8 @@ OpenMaas follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and se
 
 ## [0.2.1] - 2026-12-18
 
+- Published default Quickstart CPU `linux/amd64` prebuilt images to `ghcr.io/openmaas-org/maas/*:0.2.1`.
+
 OpenMaas v0.2.1 public release documentation sync.
 
 ### Added
