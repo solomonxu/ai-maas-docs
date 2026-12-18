@@ -3,6 +3,8 @@
 [English](./deployment.en.md) | [简体中文](./deployment.md)
 
 > OpenMaas primarily uses Docker Compose today. Helm/K8s and offline packages have a working foundation; use the code repository's `deploy/` directory as the source of truth.
+>
+> For first deployment, start with [00 Environment Prerequisites](./ref/deployment-faq/00-prerequisites.en.md) and run `bash deploy/scripts/preflight-env.sh` from the repository root.
 
 ## Deployment Modes
 

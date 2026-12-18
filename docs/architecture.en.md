@@ -2,7 +2,7 @@
 
 [English](./architecture.en.md) | [简体中文](./architecture.md)
 
-> This document describes the OpenMaas v0.2.0 architecture; APIs and deployment details may continue to evolve.
+> This document describes the OpenMaas v0.2.1 architecture; APIs and deployment details may continue to evolve.
 
 ## Overview
 

@@ -2,7 +2,7 @@
 
 [简体中文](./architecture.md) | [English](./architecture.en.md)
 
-> 本文描述 OpenMaas v0.2.0 主干架构；接口与部署细节可能继续演进。
+> 本文描述 OpenMaas v0.2.1 主干架构；接口与部署细节可能继续演进。
 
 ## 总览
 

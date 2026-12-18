@@ -2,7 +2,9 @@
 
 [简体中文](./deployment.md) | [English](./deployment.en.md)
 
-> OpenMaas v0.2.0 以单机 Docker Compose 为主，Helm/K8s 和离线包已具备基础；具体版本以代码仓库的 `deploy/` 为准。
+> OpenMaas v0.2.1 以单机 Docker Compose 为主，Helm/K8s 和离线包已具备基础；具体版本以代码仓库的 `deploy/` 为准。
+>
+> 首次部署请先完成 [00 环境预准备](./ref/deployment-faq/00-prerequisites.md)，并在仓库根目录运行 `bash deploy/scripts/preflight-env.sh`。
 
 ## 部署形态
 

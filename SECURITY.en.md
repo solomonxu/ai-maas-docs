@@ -4,7 +4,7 @@
 
 ## Supported Scope
 
-OpenMaas is currently at v0.2.0 (pre-1.0). Security fixes are handled on a best-effort basis; no production SLA is provided.
+OpenMaas is currently at v0.2.1 (pre-1.0). Security fixes are handled on a best-effort basis; no production SLA is provided.
 
 ## Reporting a Vulnerability
 

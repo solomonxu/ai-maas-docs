@@ -4,6 +4,23 @@ OpenMaas follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and se
 
 ## [Unreleased]
 
+## [0.2.1] - 2026-12-18
+
+OpenMaas v0.2.1 public release documentation sync.
+
+### Added
+
+- Bilingual User Guide and Admin Guide with Chinese and English screenshots.
+- First-deployment prerequisites, Quickstart environment preflight, and LAN access guidance.
+- Capability map, lifecycle, and deployment topology diagrams.
+- Third-party component license notices.
+
+### Changed
+
+- Updated documentation for the OpenAI-compatible inference entry and access management UI.
+- Public release version references updated to `v0.2.1`.
+- Source and documentation footers use project contributor attribution.
+
 ## [0.2.0] - 2026-12-15
 
 OpenMaas v0.2.0 public release documentation sync.

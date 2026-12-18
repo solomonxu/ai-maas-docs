@@ -49,7 +49,7 @@ OpenMaas 是面向私有化部署的模型训推与推理平台，提供基座�
 
 ## 项目状态
 
-OpenMaas `v0.2.0` 已公开发布，代码仓库：[Gitee](https://gitee.com/openmaas-org/openmaas) / [GitHub](https://github.com/openmaas-org/openmaas)。当前版本为 pre-1.0，接口和能力仍可能调整。
+OpenMaas `v0.2.1` 已公开发布，代码仓库：[Gitee](https://gitee.com/openmaas-org/openmaas) / [GitHub](https://github.com/openmaas-org/openmaas)。当前版本为 pre-1.0，接口和能力仍可能调整。
 
 ## 相关文档
 

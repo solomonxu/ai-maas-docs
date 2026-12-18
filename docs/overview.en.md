@@ -50,7 +50,7 @@ Not goals for the first public version:
 
 ## Status
 
-OpenMaas `v0.2.0` is publicly available. Code repository: [Gitee](https://gitee.com/openmaas-org/openmaas) / [GitHub](https://github.com/openmaas-org/openmaas). The current version is pre-1.0; APIs and capabilities may still change.
+OpenMaas `v0.2.1` is publicly available. Code repository: [Gitee](https://gitee.com/openmaas-org/openmaas) / [GitHub](https://github.com/openmaas-org/openmaas). The current version is pre-1.0; APIs and capabilities may still change.
 
 ## Related
 
