@@ -47,7 +47,7 @@ Training and inference require matching node architecture, vendor, and runtime. 
 
 ## Helm / K8s
 
-The Helm chart lives in `deploy/helm/maas/`. Before a production cluster deployment, prepare Kubernetes, Ingress, StorageClass, PostgreSQL, MinIO, Redis, Nacos, GPU device plugins (if needed), Secrets, network policies, TLS, and image-pull credentials. See the Helm README in the code repository for values and validation.
+The Helm chart lives in `deploy/helm/maas/`. Before a production cluster deployment, prepare Kubernetes, Ingress, StorageClass, PostgreSQL, Silo (MinIO-compatible), Redis, Nacos, GPU device plugins (if needed), Secrets, network policies, TLS, and image-pull credentials. See the Helm README in the code repository for values and validation.
 
 ## Offline Deployment
 
@@ -62,7 +62,7 @@ Prepare images and models in a connected environment, transfer them through `doc
 
 ## Operations
 
-Back up PostgreSQL and MinIO, monitor infrastructure and runtimes, configure GPU leases and capacity limits, and validate image, database migration, and rollback steps before upgrades.
+Back up PostgreSQL and Silo, monitor Silo and infrastructure and runtimes, configure GPU leases and capacity limits, and validate image, database migration, and rollback steps before upgrades.
 
 ## Related
 

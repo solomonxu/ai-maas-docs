@@ -13,7 +13,7 @@ flowchart TB
   SVC --> PS[pipeline-service]
   SVC --> RT[Python runtimes]
   PS --> DOMAIN[Base model · Dataset · Training · Artifact · Serving · Eval]
-  RT --> INFRA[PostgreSQL · MinIO · Redis · Nacos]
+  RT --> INFRA[PostgreSQL · Silo · Redis · Nacos]
   DOMAIN --> INFRA
 ```
 
@@ -24,7 +24,7 @@ Each Java service follows COLA-style boundaries:
 - **adapter**: REST controllers, WebSocket endpoints, MQ listeners;
 - **app**: application orchestration and transaction boundaries;
 - **domain**: entities, value objects, domain services, state machines, with no framework dependencies;
-- **infrastructure**: MyBatis-Plus, Redis, MinIO, and external clients.
+- **infrastructure**: MyBatis-Plus, Redis, Silo (MinIO-compatible), and external clients.
 
 ```text
 adapter → app → domain ← infrastructure
@@ -72,7 +72,7 @@ Python runtimes connect to the Java control plane over WebSocket. Pullers, train
 | Component | Purpose |
 |---|---|
 | PostgreSQL | database/schema-per-service business data |
-| MinIO | model, dataset, artifact, and log object storage |
+| Silo (MinIO-compatible) | model, dataset, artifact, and log object storage |
 | Redis | sessions, registry, cache, and event support |
 | Nacos | service discovery and configuration |
 | RocketMQ | asynchronous jobs and decoupling where enabled |

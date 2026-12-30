@@ -24,7 +24,7 @@ flowchart TB
   PS --> DOMAIN[Base model · Dataset · Training · Artifact · Serving · Eval]
   TR --> RUNTIME[Python runtimes]
   SV --> RUNTIME
-  RUNTIME --> INFRA[PostgreSQL · MinIO · Redis · Nacos]
+  RUNTIME --> INFRA[PostgreSQL · Silo · Redis · Nacos]
   DOMAIN --> INFRA
 ```
 
@@ -35,7 +35,7 @@ flowchart TB
 - **adapter**：REST Controller、WebSocket Endpoint、MQ Listener；
 - **app**：应用编排、事务边界、跨聚合协调；
 - **domain**：实体、值对象、领域服务、状态机，零框架依赖；
-- **infrastructure**：MyBatis-Plus、Redis、MinIO、外部客户端实现。
+- **infrastructure**：MyBatis-Plus、Redis、Silo（MinIO 兼容）、外部客户端实现。
 
 依赖方向：
 
@@ -96,7 +96,7 @@ Run → Stage → Domain service call → Event / Log / Cost
 | 组件 | 用途 |
 |---|---|
 | PostgreSQL | database/schema-per-service 的业务数据 |
-| MinIO | 模型、数据集、制品和日志对象存储 |
+| Silo（MinIO 兼容） | 模型、数据集、制品和日志对象存储 |
 | Redis | 会话、注册表、缓存和事件辅助 |
 | Nacos | 注册与配置中心 |
 | RocketMQ | 异步任务与解耦（按部署启用） |

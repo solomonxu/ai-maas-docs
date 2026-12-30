@@ -30,7 +30,7 @@ OpenMaas 是面向私有化部署的模型训推与推理平台，覆盖基座�
 
 ![OpenMaas 部署与运行拓扑](./docs/public-assets/readme/openmaas-runtime-topology.zh.svg)
 
-平台由 Web 控制台与 API 客户端接入，经 Spring Cloud Gateway 进入 Java 管理面与 WebSocket Runtime Hub，控制 Python 运行时与算力节点，并共享 PostgreSQL、MinIO、Redis、Nacos 数据与中间件；支持单机 Compose、管理面/运行时分离部署以及 Helm/K8s。详细架构见 [ARCHITECTURE.md](./docs/architecture.md)，完整文档见文档站。
+平台由 Web 控制台与 API 客户端接入，经 Spring Cloud Gateway 进入 Java 管理面与 WebSocket Runtime Hub，控制 Python 运行时与算力节点，并共享 PostgreSQL、Silo（MinIO 兼容对象存储）、Redis、Nacos 数据与中间件；支持单机 Compose、管理面/运行时分离部署以及 Helm/K8s。详细架构见 [ARCHITECTURE.md](./docs/architecture.md)，完整文档见文档站。
 
 ## 核心能力
 

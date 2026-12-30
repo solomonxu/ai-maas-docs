@@ -4,6 +4,10 @@ OpenMaas follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and se
 
 ## [Unreleased]
 
+### Changed
+
+- Switched the default object storage image to Silo (`pgsty/silo:RELEASE.2026-12-16T00-00-00Z`) across Quickstart, Compose, Helm, and deployment documentation.
+
 ## [0.2.1] - 2026-12-18
 
 - Published default Quickstart CPU `linux/amd64` prebuilt images to `ghcr.io/openmaas-org/maas/*:0.2.1`.

@@ -54,7 +54,7 @@ Gateway: http://localhost:18080
 基础 Helm chart 位于代码仓库 `deploy/helm/maas/`。正式集群部署前需要准备：
 
 - Kubernetes、Ingress、StorageClass；
-- PostgreSQL、MinIO、Redis、Nacos（内置或外部）；
+- PostgreSQL、Silo（MinIO 兼容）、Redis、Nacos（内置或外部）；
 - GPU Operator / Device Plugin（如使用 GPU）；
 - Secret、网络策略、TLS 和镜像拉取凭据。
 
@@ -78,8 +78,8 @@ Gateway: http://localhost:18080
 
 ## 安全与运维建议
 
-- 备份 PostgreSQL 与 MinIO；
-- 监控 Postgres、MinIO、Redis、Nacos 和运行时组件；
+- 备份 PostgreSQL 与 Silo；
+- 监控 Postgres、Silo、Redis、Nacos 和运行时组件；
 - 为 GPU 任务设置租约、队列和容量上限；
 - 为流水线配置预检、审批、预算和告警；
 - 生产升级前先验证镜像、数据库迁移和回滚方案。
